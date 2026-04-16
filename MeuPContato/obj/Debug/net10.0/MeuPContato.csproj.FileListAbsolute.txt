@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\MeuPContato\MeuPContato\bin\Debug\net10.0\MeuPContato.exe
+C:\Users\User\source\repos\MeuPContato\MeuPContato\bin\Debug\net10.0\MeuPContato.deps.json
+C:\Users\User\source\repos\MeuPContato\MeuPContato\bin\Debug\net10.0\MeuPContato.runtimeconfig.json
+C:\Users\User\source\repos\MeuPContato\MeuPContato\bin\Debug\net10.0\MeuPContato.dll
+C:\Users\User\source\repos\MeuPContato\MeuPContato\bin\Debug\net10.0\MeuPContato.pdb
+C:\Users\User\source\repos\MeuPContato\MeuPContato\obj\Debug\net10.0\MeuPContato.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\MeuPContato\MeuPContato\obj\Debug\net10.0\MeuPContato.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\MeuPContato\MeuPContato\obj\Debug\net10.0\MeuPContato.AssemblyInfo.cs
+C:\Users\User\source\repos\MeuPContato\MeuPContato\obj\Debug\net10.0\MeuPContato.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\MeuPContato\MeuPContato\obj\Debug\net10.0\MeuPContato.dll
+C:\Users\User\source\repos\MeuPContato\MeuPContato\obj\Debug\net10.0\refint\MeuPContato.dll
+C:\Users\User\source\repos\MeuPContato\MeuPContato\obj\Debug\net10.0\MeuPContato.pdb
+C:\Users\User\source\repos\MeuPContato\MeuPContato\obj\Debug\net10.0\MeuPContato.genruntimeconfig.cache
+C:\Users\User\source\repos\MeuPContato\MeuPContato\obj\Debug\net10.0\ref\MeuPContato.dll

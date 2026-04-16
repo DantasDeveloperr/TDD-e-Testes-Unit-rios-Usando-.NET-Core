@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MeuPContato/MeuPContato.csproj" />
+  <Project Path="TestContato/TestContato.csproj" />
+</Solution>
